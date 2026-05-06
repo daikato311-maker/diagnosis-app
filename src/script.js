@@ -266,7 +266,7 @@
         <p class="section-pill">Your Type</p>
         <h2>${escapeHtml(result.name)}</h2>
         <button class="image-zoom-button" type="button" data-action="zoom-image" aria-label="${escapeHtml(result.name)}の画像を拡大表示する">
-          <img class="result-image" src="./public/images/${typeId}.jpg" alt="${escapeHtml(result.name)}のイメージ" />
+          <img class="result-image" src="/images/${typeId}.jpg" alt="${escapeHtml(result.name)}のイメージ" />
           <span class="image-zoom-hint">画像をタップして拡大</span>
         </button>
         <p class="result-description">${escapeHtml(result.description)}</p>
@@ -279,7 +279,7 @@
 
     screen.querySelector("[data-action='restart']").addEventListener("click", renderStart);
     screen.querySelector("[data-action='zoom-image']").addEventListener("click", () => {
-      openImageModal(`./public/images/${typeId}.jpg`, `${result.name}のイメージ`);
+      openImageModal(`/images/${typeId}.jpg`, `${result.name}のイメージ`);
     });
   }
 
