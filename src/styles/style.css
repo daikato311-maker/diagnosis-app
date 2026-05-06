@@ -825,16 +825,43 @@ button {
   }
 
   .start-hero h1 {
-    font-size: clamp(1.05rem, 4.65vw, 1.42rem);
-    letter-spacing: 0.12em;
+    width: 100%;
+    max-width: 21rem;
+    font-size: clamp(1.08rem, 5.2vw, 1.46rem);
+    line-height: 1.65;
+    letter-spacing: 0.06em;
   }
 
   .start-hero h1 span:first-child {
-    letter-spacing: 0.2em;
+    letter-spacing: 0.16em;
+  }
+
+  .start-hero h1 span:last-child {
+    white-space: normal;
   }
 
   .start-message p br {
     display: none;
+  }
+
+  .start-message p {
+    width: min(100%, 20rem);
+    line-height: 1.9;
+  }
+
+  .start-decoration {
+    font-size: clamp(1.15rem, 6vw, 1.75rem);
+    opacity: 0.42;
+  }
+
+  .start-decoration-left {
+    top: 52px;
+    left: 2px;
+  }
+
+  .start-decoration-right {
+    top: 78px;
+    right: 2px;
   }
 
   .completion-hero h1 {
